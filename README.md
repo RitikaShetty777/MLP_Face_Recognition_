@@ -1,4 +1,5 @@
-Face Recognition using PCA, LDA & MLP
+(❁´◡`❁) Face Recognition using PCA, LDA & MLP
+
 📌 Overview
 
 This project implements a Face Recognition System using classical Machine Learning and Artificial Neural Networks.
@@ -88,23 +89,6 @@ dataset/
     │   ├── img1.jpg
     │   ├── img2.jpg
     └── Person_N/
-
-🚀 How to Run the Project
-1️⃣ Clone the Repository
-git clone https://github.com/your-username/your-repo-name.git
-cd your-repo-name
-
-2️⃣ Install Required Dependencies
-pip install numpy opencv-python scikit-learn matplotlib
-
-3️⃣ Update Dataset Path
-
-In the code, update:
-
-dir_name = "path_to_your_dataset/faces/"
-
-4️⃣ Run the Program
-python face_recognition_mlp.py
 
 📊 Results
 
